@@ -15,5 +15,13 @@
   },
   "allowScripts": {
     "sqlite3@6.0.1": true
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vVantix/codebarre.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vVantix/codebarre/issues"
+  },
+  "homepage": "https://github.com/vVantix/codebarre#readme"
 }
